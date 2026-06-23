@@ -1,0 +1,6 @@
+{
+  "name": "Laxmi Private Tuition",
+  "description": "Premium coaching for CBSE, JEE/NEET Foundations, and Olympiads. Small batches of 20 students, NCERT-first focus, and personalized academic cultivation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

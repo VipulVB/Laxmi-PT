@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-beige: #FDFBF7;
+  --color-brand-cream: #F4EBD0;
+  --color-brand-navy: #0A192F;
+  --color-brand-navy-light: #162A4A;
+  --color-brand-gold: #D4AF37;
+  --color-brand-gold-dark: #B08C23;
+  --color-brand-gold-light: #F4EBD0;
+  --color-brand-saffron: #8B6E0D;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-brand-beige);
+}
+
+body {
+  background-color: var(--color-brand-beige);
+  color: var(--color-brand-navy);
+  font-family: var(--font-sans);
+}
+
+/* Custom scrollbar for brand feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FDFBF7;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B08C23;
+}
